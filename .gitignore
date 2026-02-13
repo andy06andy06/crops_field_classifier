@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+@eaDir/
+%PATH%/
+crops_image/
+log/
+test_image/
+train_image/
+
+*.pth
